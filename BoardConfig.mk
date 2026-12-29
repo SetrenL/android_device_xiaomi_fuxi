@@ -13,6 +13,8 @@ include device/xiaomi/sm8550-common/BoardConfigCommon.mk
 TARGET_SCREEN_DENSITY := 420
 
 # Kernel
+TARGET_KERNEL_ADDITIONAL_FLAGS += LOCALVERSION= BUILD_NUMBER=
+
 BOOT_KERNEL_MODULES += \
 	fts_touch_spi.ko
 
